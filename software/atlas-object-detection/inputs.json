@@ -1,0 +1,12 @@
+{
+  "atlas-chip-jtag.zip": {
+    "sha256": "b7aaf5a932829b3d7741d2fb8f3ee3023f550f60bdb30371ea18ee4aa9f9b4f5",
+    "files_copied": 1198,
+    "entries_skipped": 3
+  },
+  "atlas-split-detector.zip": {
+    "sha256": "fb1ce2ce47ab556869aeda53c471bd609da9c43c414a7e814c60f25802626a5f",
+    "files_copied": 29,
+    "entries_skipped": 26127
+  }
+}
